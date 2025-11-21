@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VSP PLUSS SIA</title>
+
+<style>
+    html {
+        scroll-behavior: smooth; /* Плавная прокрутка */
+    }
+
+    body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background-color: #f4f4f4;
+        color: #222;
+        font-size: 22px;
+    }
+
+    h1, h2, h3 {
+        margin: 0 0 20px 0;
+        font-weight: 700;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+        height: 100vh;
+        background: url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: white;
+    }
+    .hero::after {
+        content: "";
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.55);
+    }
+    .hero-content {
+        position: relative;
+        max-width: 900px;
+        padding: 20px;
+    }
+    .hero h1 {
+        font-family: "Times New Roman", serif;
+        font-size: 58px;
+        font-weight: bold;
+    }
+    .hero p {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+    .btn {
+        background: #0078D7;
+        color: white;
+        padding: 15px 35px;
+        font-size: 24px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        text-decoration: none;
+    }
+
+    /* ================= SECTIONS ================= */
+    section {
+        padding: 80px 10%;
+    }
+    .section-title {
+        font-size: 42px;
+        margin-bottom: 40px;
+        font-weight: 800;
+    }
+
+    /* ================= ABOUT ================= */
+    .about {
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        flex-wrap: wrap;
+    }
+    .about img {
+        width: 45%;
+        border-radius: 10px;
+        min-width: 300px;
+    }
+
+    /* ================= SERVICES ================= */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 30px;
+    }
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    /* ================= ADVANTAGES ================= */
+    .adv-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 30px;
+    }
+    .adv-item {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    /* ================= PROCESS ================= */
+    .process {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+    }
+    .step {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    /* ================= CONTACTS ================= */
+    .contacts {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+    .contacts img {
+        width: 48%;
+        border-radius: 12px;
+        min-width: 300px;
+    }
+    .contacts-text {
+        width: 50%;
+        min-width: 300px;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="hero-content">
+        <h1><b>VSP PLUSS SIA</b></h1>
+        <p>Mēs palīdzam uzņēmumiem strukturēt biznesa attīstību, palielināt e-komercijas efektivitāti un izveidot stabilas digitālās pārdošanas sistēmas. Strādājam gan ar jauniem projektiem, gan uzņēmumiem, kuri vēlas uzlabot esošos procesus.</p>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="par-mums">
+    <h2 class="section-title">Kas mēs esam?</h2>
+    <div class="about">
+        <div>
+            <p>VSP PLUSS SIA ir konsultāciju uzņēmums, kas specializējas biznesa struktūras uzlabošanā un e-komercijas risinājumu ieviešanā. Mēs strādājam ar datiem, tirgus analītiku un reāliem pārdošanas rādītājiem, lai palīdzētu klientiem sasniegt stabilus rezultātus. Mūsu pieeja balstās uz praktisku pieredzi starptautiskajos tirgos, īpaši fokusējoties uz digitālo pārdošanu un procesu automatizāciju. Piedāvājam gan stratēģiskus, gan tehniskus risinājumus, kas pielāgoti katra klienta vajadzībām.</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?auto=format&fit=crop&w=1200&q=80" alt="About image">
+    </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="servisi">
+    <h2 class="section-title">Mūsu piedāvātie risinājumi</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Biznesa konsultācijas</h3>
+            <p>Mēs analizējam uzņēmuma struktūru, finanses, tirgus pozīciju un procesus, lai noteiktu optimālākos attīstības ceļus. Palīdzam izvēlēties stratēģiju, kas nodrošina reālu izaugsmi un stabilitāti ilgtermiņā.</p>
+        </div>
+        <div class="card">
+            <h3>E-komercijas konsultācijas</h3>
+            <p>Piedāvājam pilnu e-komercijas auditu: platformu izvēle, datu plūsmas sakārtošana, klientu ceļa optimizācija un pārdošanas kanālu uzlabošana. Mūsu mērķis — paaugstināt konversiju un samazināt izmaksas.</p>
+        </div>
+        <div class="card">
+            <h3>E-komercijas attīstība</h3>
+            <p>Veidojam un pilnveidojam tiešsaistes veikalus, ieviešam automatizācijas risinājumus un nodrošinām stabilu integrāciju ar noliktavu, loģistiku un maksājumu sistēmām. Strādājam, lai digitalizācija palīdzētu biznesam augt.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= ADVANTAGES ================= -->
+<section id="prieksrocibas">
+    <h2 class="section-title">Kāpēc uzņēmumi izvēlas mūs?</h2>
+    <div class="adv-list">
+        <div class="adv-item">
+            <h3>Reāla pieredze tirgū</h3>
+            <p>Mūsu komanda strādā ar dažādu nozaru uzņēmumiem Baltijā un Eiropā, tāpēc precīzi zinām, kas darbojas un kas ne. Mēs nebalstāmies uz teoriju — tikai praksē pārbaudīti risinājumi.</p>
+        </div>
+        <div class="adv-item">
+            <h3>Dziļa e-komercijas izpratne</h3>
+            <p>Mēs redzam pilnu digitālās pārdošanas ciklu — no klienta pirmās vizītes līdz atkārtotam pirkumam. Tas ļauj piedāvāt risinājumus, kas ievērojami palielina produktivitāti.</p>
+        </div>
+        <div class="adv-item">
+            <h3>Elastīga un ātra komunikācija</h3>
+            <p>Strādājam ciešā sadarbībā ar klientu, pielāgojot procesus tieši viņa vajadzībām. Mēs spējam ātri reaģēt, sniegt risinājumus un palīdzēt ieviešanas laikā.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section id="process">
+    <h2 class="section-title">Kā notiek mūsu sadarbība?</h2>
+    <div class="process">
+        <div class="step">
+            <h3>1. Analīze un izpēte</h3>
+            <p>Izpētām uzņēmuma procesus, izvērtējam pārdošanas kanālus un identificējam problēmpunktus, kas kavē izaugsmi.</p>
+        </div>
+        <div class="step">
+            <h3>2. Risinājuma izstrāde</h3>
+            <p>Izstrādājam pielāgotu stratēģiju ar konkrētiem tehniskiem un biznesa uzlabojumiem, kas balstīti uz datiem.</p>
+        </div>
+        <div class="step">
+            <h3>3. Ieviešana un atbalsts</h3>
+            <p>Palīdzam ieviest izstrādātos risinājumus un nodrošinām nepārtrauktu atbalstu līdz vēlamo rezultātu sasniegšanai.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACTS ================= -->
+<section id="contacts" class="contacts">
+    <div class="contacts-text">
+        <h2 class="section-title">Sazinies ar mums</h2>
+        <p>Mēs labprāt palīdzēsim jums izstrādāt efektīvus risinājumus jūsu biznesa un e-komercijas attīstībai. Rakstiet mums, un mēs sazināsimies ar jums tuvākajā laikā.</p>
+        <p>Izveidosim ilgtspējīgu, uz datiem balstītu risinājumu, kas palīdzēs jūsu biznesam sasniegt jaunu līmeni.</p>
+        <p><b>E-pasts:</b> team@vsppluss.plus</p>
+        <p><b>Adrese:</b> 13A Kokneses prospekts, Rīga LV-1014</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&w=1200&q=80" alt="Contacts image">
+</section>
+
+</body>
+</html>
